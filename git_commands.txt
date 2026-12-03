@@ -1,0 +1,12 @@
+﻿git clone https://github.com/hoda70477-max/gdg-cic-data-science-track.git - Clone the remote repository.
+git status - Check the working tree status.
+git add . - Stage all project files.
+git commit -m "Add track repository template" - Commit the initial template.
+git push -u origin main - Push the main branch to GitHub.
+git add assignments/A04_Weather_Analyst/A04_Weather_Analyst_completed.ipynb - Stage the A04 notebook.
+git commit -m "Add A04 from the command line" - Commit A04 using the required message.
+git push - Push A04 to GitHub.
+git add README.md - Stage the README update.
+git commit -m "Update assignment completion status" - Commit the progress update.
+git push - Push the README update.
+
